@@ -1,7 +1,7 @@
-# Trabalho Prático:
-# Internet das Coisas (IoT)
+###Trabalho Prático:
+#Internet das Coisas (IoT)
 
-## Dupla 02:
+### Dupla 02:
 * KLEITON DE SOUZA ROCHA
 * RICHARD RIBEIRO SILVA
 
